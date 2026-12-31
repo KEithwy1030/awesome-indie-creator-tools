@@ -20,16 +20,20 @@ A tool is listed only if it: actually works today; has an official site or repos
 
 | Tool | Pricing | Platforms | Solves | Best for | Verified |
 |---|---|---|---|---|---|
-| [Godot Engine](https://godotengine.org/) | open-source | Windows, macOS, Linux, Web | Build 2D/3D games in one editor and export to web and desktop without royalties. | Indie devs who want a full engine, not just a library | 2026-12-17 |
-| [Phaser](https://phaser.io/) | open-source | Web | Ship 2D browser games fast with scenes, physics, input and tilemaps built in. | JS/TS developers making HTML5 games | 2026-12-17 |
-| [GDevelop](https://gdevelop.io/) | freemium | Windows, macOS, Linux, Web | Make 2D games with visual events instead of code, then export to web and stores. | Beginners and no-code creators | 2026-12-17 |
-| [Defold](https://defold.com/) | free | Windows, macOS, Linux, Web | Keep web/mobile game builds tiny with a Lua engine built for small downloads. | Casual and portal game developers | 2026-12-17 |
-| [PixiJS](https://pixijs.com) | open-source | Web | Render fast 2D WebGL graphics when you want to build your own game layer. | Web developers who need rendering, not a full engine | 2026-12-17 |
-| [Three.js](https://threejs.org) | open-source | Web | Add 3D scenes to the browser without writing raw WebGL. | Web developers making 3D games or showcases | 2026-12-17 |
-| [PlayCanvas](https://playcanvas.com) | freemium | Web | Edit and publish 3D web games from a browser-based editor. | Teams that want cloud editing for 3D web projects | 2026-12-17 |
-| [Construct](https://www.construct.net/) | freemium | Web | Prototype 2D games quickly with event sheets in the browser. | Non-programmers and rapid prototypers | 2026-12-17 |
-| [LDtk](https://ldtk.io/) | open-source | Windows, macOS, Linux | Design 2D levels with auto-tiling and typed entities, then export JSON/PNG for your engine. | 2D indie devs making platformer or top-down games | 2026-12-21 |
-| [Motion Port](https://lz020316.github.io/motion-port/) | open-source | Web | Convert a Rive state machine into a single JSON GDevelop extension so switches can be toggled from event actions; free in the browser, MIT-licensed, exporter supports top-level inputs (official site and repo). | GDevelop creators who want Rive state-machine animation without writing animation code | 2026-12-25 |
+| [Godot Engine](https://godotengine.org/) | open-source | Windows, macOS, Linux, Web | Build 2D/3D games in one editor and export to web and desktop without royalties. | Indie devs who want a full engine, not just a library | 2026-12-31 |
+| [Phaser](https://phaser.io/) | open-source | Web | Ship 2D browser games fast with scenes, physics, input and tilemaps built in. | JS/TS developers making HTML5 games | 2026-12-31 |
+| [GDevelop](https://gdevelop.io/) | freemium | Windows, macOS, Linux, Web | Make 2D games with visual events instead of code, then export to web and stores. | Beginners and no-code creators | 2026-12-31 |
+| [Defold](https://defold.com/) | free | Windows, macOS, Linux, Web | Keep web/mobile game builds tiny with a Lua engine built for small downloads. | Casual and portal game developers | 2026-12-31 |
+| [PixiJS](https://pixijs.com) | open-source | Web | Render fast 2D WebGL graphics when you want to build your own game layer. | Web developers who need rendering, not a full engine | 2026-12-31 |
+| [Three.js](https://threejs.org) | open-source | Web | Add 3D scenes to the browser without writing raw WebGL. | Web developers making 3D games or showcases | 2026-12-31 |
+| [PlayCanvas](https://playcanvas.com) | freemium | Web | Edit and publish 3D web games from a browser-based editor. | Teams that want cloud editing for 3D web projects | 2026-12-31 |
+| [Construct](https://www.construct.net/) | freemium | Web | Prototype 2D games quickly with event sheets in the browser. | Non-programmers and rapid prototypers | 2026-12-31 |
+| [LDtk](https://ldtk.io/) | open-source | Windows, macOS, Linux | Design 2D levels with auto-tiling and typed entities, then export JSON/PNG for your engine. | 2D indie devs making platformer or top-down games | 2026-12-31 |
+| [Motion Port](https://lz020316.github.io/motion-port/) | open-source | Web | Convert a Rive state machine into a single JSON GDevelop extension so switches can be toggled from event actions; free in the browser, MIT-licensed, exporter supports top-level inputs (official site and repo). | GDevelop creators who want Rive state-machine animation without writing animation code | 2026-12-31 |
+| [Tiled](https://www.mapeditor.org/) | open-source | Windows, macOS, Linux | Edit tile maps and annotate levels with objects and custom properties, then export the open TMX format into any engine; free and open source (official site). | 2D indie devs who need a dedicated level editor instead of hand-coding maps | 2026-12-31 |
+| [Ren'Py](https://www.renpy.org/) | open-source | Windows, macOS, Linux, Android, iOS | Write visual novels and life-sim games in an easy script language with Python for complex logic; open source and free for commercial use (official site). | Story-first creators shipping visual novels without building an engine | 2026-12-31 |
+| [Bevy](https://bevy.org/) | open-source | Windows, macOS, Linux, Web | Build data-driven games in Rust with a parallel ECS, no license fees or sales cuts; free and open source under MIT/Apache-2.0 (official site). | Rust developers who want a code-first engine instead of an editor | 2026-12-31 |
+| [Twine](https://twinery.org/) | open-source | Windows, macOS, Linux, Web | Create interactive nonlinear stories visually and publish straight to HTML, extending with variables, CSS and JavaScript when ready; open source, commercial use allowed (official site). | Writers and narrative designers prototyping branching stories with no code | 2026-12-31 |
 
 ### Video & captions
 
